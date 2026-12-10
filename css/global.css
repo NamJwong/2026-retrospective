@@ -9,6 +9,7 @@
   z-index: auto;
 }
 
+/* MEMO: 회고 컨테이너의 각 요소들에 임의 z-index를 설정하는 것이 규칙이기 때문에. */
 .retrospective_container > * {
   position: relative;
 }
