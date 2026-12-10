@@ -1,0 +1,16 @@
+.main_container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+.retrospective_container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: auto;
+}
+
+.retrospective_container > * {
+  position: relative;
+}
